@@ -4,8 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
-    <link rel="icon" href="favicon.ico">
-    <title>Weather App</title>
+    <link rel="icon" href="images/favicon.ico">
+    <title>Weather Dashboard</title>
 </head>
 <body>
     
@@ -52,7 +52,7 @@
 
 
 
-        async function checkWeather(city){  // this function takes a sometimesfor execute process so we will use for async function 
+        async function checkWeather(city){  // this function takes a sometimes for execute process so we will use for async function 
           
             const response = await fetch(apiUrl + city + `&appid=${apiKey}`);// fetch means it will call the API keys and await is wait for    some elements 
             
